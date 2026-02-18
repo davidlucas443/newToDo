@@ -1,4 +1,4 @@
-package com.List.ToDo.dto;
+package com.List.ToDo.dto.tarefaDto;
 
 import com.List.ToDo.entities.Status;
 import com.List.ToDo.entities.Tarefa;
@@ -13,7 +13,7 @@ import java.time.LocalDate;
 @NoArgsConstructor
 @Getter
 @Setter
-public class TarefaDto {
+public class TarefaResquestDto {
 
     private String nome;
     private String descricao;
@@ -23,7 +23,7 @@ public class TarefaDto {
 
     private Long idUser;
 
-    public TarefaDto(Tarefa tarefa) {
+    public TarefaResquestDto(Tarefa tarefa) {
         this.nome = tarefa.getNome();
         this.descricao = tarefa.getDescricao();
         this.status = tarefa.getStatus();
